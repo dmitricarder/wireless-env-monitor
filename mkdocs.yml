@@ -1,0 +1,68 @@
+site_name: Wireless Environmental Monitoring
+site_url: https://sitename.example
+theme:
+  name: material
+  icon:
+    logo: material/coolant-temperature
+  features:
+    - navigation.sections
+    - navigation.top
+  palette:
+    # Dark Mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Dark mode
+      primary: blue
+      accent: deep purple
+
+    # Light Mode
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Light mode
+      primary: blue
+      accent: deep orange
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - 'Meet the Kit': 1-gettingstarted/a-meetthekit.md
+      - 'BOM & Sourcing': 1-gettingstarted/b-sourcing.md
+      - 'Software': 1-gettingstarted/c-software.md
+  - Base DXM Station:
+      - 'DXM Configuration': 2-dxmbase/a-dxmconfig.md
+      - 'Base Station Assembly': 2-dxmbase/b-baseassy.md
+  - Remote Station:
+      - 'Setting SIDs': 3-remotestation/a-settingsids.md
+      - 'Remote Station Assembly': 3-remotestation/b-stationassy.md
+      - 'Pairing Radios': 3-remotestation/c-pairingradios.md
+  - Programming:
+      - 'Intro to Scripting': 4-prog/a-introtoscripting.md
+      - 'Operating Script': 4-prog/b-operatingscript.md
+  - Kepware Setup:
+      - 'Device Setup': 5-kepware/a-devicesetup.md
+      - 'Tag Setup': 5-kepware/b-tagsetup.md
+      - 'Advanced Tags': 5-kepware/c-advtagsetup.md
+  - Ignition Setup:
+      - 'Adding Tags to Edge': 6-ignition/a-addtags.md
+  - Power BI Setup:
+      - 'Database Logging': 7-powerbi/a-databaselogging.md
+      - 'Database Connection': 7-powerbi/b-databaseconn.md
+      - 'Creating Visuals': 7-powerbi/c-creatingvisuals.md
+      - 'Publishing Report': 7-powerbi/d-publishingreport.md
+      - 'Power BI Gateway': 7-powerbi/e-powerbigateway.md
+      - 'Report Refresh': 7-powerbi/f-reportrefresh.md
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - extra.css
