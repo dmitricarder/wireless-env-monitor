@@ -2,7 +2,7 @@
 
 ## Step 1
 
-Begin by connecting the DXM1200 to power with the power adapter (PSW-24-1) into a wall socket and the M12 connector into the '0/Pwr' connector. Then connect your computer to the DXM with the D-Code M12 to RJ45 Ethernet cable.
+Begin by connecting power to your DXM1200 station with a wall socket. Then connect your computer to the DXM with the RJ45 Ethernet cable.
 
 ![dxmprogconnection](images/dxmprogconnection.png){ width="800" }
 /// caption
@@ -91,6 +91,8 @@ Timezone and current time successfully updated
 
 In the 'Settings' -> 'Ethernet' tab, tick the box to 'Enable UDP Console'. This will allow us to see messages and errors later on in the process.
 
+Change the IP address to 'Static'
+
 ![udpconsole](images/udpconsole.png){ width="600" }
 /// caption
 UDP console enabled
@@ -107,9 +109,15 @@ DXM administration options
 
 ## Step 12
 
-Lastly take the opportunity to save the changes to the .xml configuration file.
+Save these changes to the .xml configuration file.
 
 ![filesave](images/filesave.png){ width="225" }
 /// caption
 File > Save prompt
 ///
+
+## Step 13
+
+Now lets upload the configuration file to the DXMR.
+
+Under construction...

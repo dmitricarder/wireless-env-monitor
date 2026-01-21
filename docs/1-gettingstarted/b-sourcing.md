@@ -24,11 +24,11 @@ For each remote station you will need:
 | R95-8M125-M125Q-P       | 1     | $115.00    | 8-Port Molded Junction Box            |
 | S15C-I-MQ               | 2     | $109.00    | Analog to Modbus Signal Converter     |
 
-You may also find a few optional accessories useful, such as magnets for mounting remote stations without drilling and a programming cable for configuring the Banner radios/converters. Additionally, keeping a dedicated power supply on hand allows your calibration lab to quickly plug in and power the temperature/humidity transmitter during calibration procedures.
+You may also find a few optional accessories useful, such as magnets for mounting stations without drilling and a programming cable for configuring the Banner devices. Additionally, keeping a dedicated power supply on hand allows your calibration lab to quickly plug in and power the temperature/humidity transmitter during calibration procedures.
 
 | Part Number             | Qty   | Cost (USD) | Description                           |
 | :---------------------- | :---: | ---------: | :------------------------------------ |
-| BWA-BK-020              | 1     | $28.00     | 2x 80lb Pull Magnets with Screw Pack  |
+| BWA-BK-020              | 2     | $28.00     | 2x 80lb Pull Magnets with Screw Pack  |
 | BWA-UCT-900             | 1     | $209.00    | RS-485 to USB Adapter Cable           |
 | PSW-24-1                | 1     | $66.00     | Power Supply (100-240V AC to 24V DC)  |
 
@@ -44,19 +44,25 @@ For applications requiring the highest level of environmental monitoring confide
 
 If you want to learn more about the RHPX transmitter, you may visit the user guide and specs [here](https://assets.dwyeromega.com/manuals-do/AQ_RHPX_A_Manual.pdf){:target="_blank"}.
 
-## Miscellaneous Components
+## Miscellaneous Items
 
-In addition to the components listed above, there are a few supplementary items you may already have available or can easily source on your own. Items such as zip ties for cable management, taps and screws for mounting devices to brackets, colored heat‑shrink to distinguish temperature and humidity sensor wiring, and a label maker for component SID identification.
+In addition to the components listed above, there are a few supplementary items you may already have available or can easily source on your own. Items such as zip ties for cable management, taps and screws for mounting devices to brackets, colored heat‑shrink to distinguish temperature and humidity sensor wiring, and a tools for assembly.
 
-| Description                 | Qty                  |
-| :-------------------------- | :------------------- |
-| Small zipties               | Handful              |
-| M4 x 20mm screws            | 2 per Remote Station |
-| M4 Tap                      | 1                    |
-| M5 x 10mm screws            | 4 per Transmitter    |
-| M5 Tap                      | 1                    |
-| Two colors of 1" Heatshrink | 6" length            |
-| Label Maker                 | N/A                  |
+Components:
+| Description                 | Qty                    |
+| :-------------------------- | :--------------------- |
+| Small zipties               | Handful                |
+| M4 x 20mm screws            | 2 per Remote Station   |
+| M5 x 10mm screws            | 4 per Transmitter      |
+| 1/4-20 x 0.5 in screws      | 2 per DXM Base Station |
+| Two colors of 1" Heatshrink | 6" length              |
+
+Tools:
+| Description               |
+| :------------------------ |
+| Allen Wrenches            |
+| M4 & M5 Tap               |
+| Label Maker               |
 
 ## 3D Printed Components
 

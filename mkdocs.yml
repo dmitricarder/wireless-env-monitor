@@ -31,12 +31,13 @@ nav:
       - 'BOM & Sourcing': 1-gettingstarted/b-sourcing.md
       - 'Software': 1-gettingstarted/c-software.md
   - Base DXM Station:
-      - 'DXM Configuration': 2-dxmbase/a-dxmconfig.md
       - 'Base Station Assembly': 2-dxmbase/b-baseassy.md
+      - 'DXM Configuration': 2-dxmbase/a-dxmconfig.md
   - Remote Station:
       - 'Setting SIDs': 3-remotestation/a-settingsids.md
-      - 'Remote Station Assembly': 3-remotestation/b-stationassy.md
-      - 'Pairing Radios': 3-remotestation/c-pairingradios.md
+      - 'Transmitter Assembly': 3-remotestation/b-transmitterassy.md
+      - 'Remote Station Assembly': 3-remotestation/c-stationassy.md
+      - 'Pairing Radios': 3-remotestation/d-pairingradios.md
   - Programming:
       - 'Intro to Scripting': 4-prog/a-introtoscripting.md
       - 'Operating Script': 4-prog/b-operatingscript.md
